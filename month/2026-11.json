@@ -1,13 +1,13 @@
 {
   "month": "2026-11",
   "snapshot_date": "2026-11-30",
-  "fetched_at_utc": "2026-11-30T03:32:59.758Z",
+  "fetched_at_utc": "2026-11-30T03:52:21.505Z",
   "tz": "America/Sao_Paulo",
   "mode": "month-close",
-  "source": "https://calculadora-status.pages.dev/metrics?hours=24&ts=1796009578914",
+  "source": "https://calculadora-status.pages.dev/metrics?hours=24&ts=1796010740685",
   "data": {
     "ok": true,
-    "at": "2026-11-30T03:32:59.063Z",
+    "at": "2026-11-30T03:52:20.845Z",
     "period": {
       "mode": "hours",
       "hours": 24,
