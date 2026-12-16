@@ -1,12 +1,12 @@
 {
   "snapshot_date": "2026-12-15",
-  "fetched_at_utc": "2026-12-16T04:30:02.792Z",
+  "fetched_at_utc": "2026-12-16T19:35:44.894Z",
   "tz": "America/Sao_Paulo",
   "mode": "daily",
-  "source": "https://calculadora-status.pages.dev/metrics?hours=24&ts=1797395400605",
+  "source": "https://calculadora-status.pages.dev/metrics?hours=24&ts=1797449743515",
   "data": {
     "ok": true,
-    "at": "2026-12-16T04:30:00.845Z",
+    "at": "2026-12-16T19:35:43.788Z",
     "period": {
       "mode": "hours",
       "hours": 24,
