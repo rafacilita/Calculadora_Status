@@ -1,0 +1,38 @@
+{
+  "snapshot_date": "2026-12-20",
+  "fetched_at_utc": "2026-12-21T19:20:54.296Z",
+  "tz": "America/Sao_Paulo",
+  "mode": "daily",
+  "source": "https://calculadora-status.pages.dev/metrics?hours=24&ts=1797880853156",
+  "data": {
+    "ok": true,
+    "at": "2026-12-21T19:20:53.601Z",
+    "period": {
+      "mode": "hours",
+      "hours": 24,
+      "month": null,
+      "from": null,
+      "to": null,
+      "status": "success",
+      "scriptName": "crr-api"
+    },
+    "upstash": {
+      "ok": false,
+      "total_monthly_requests": null,
+      "monthly_reads": null,
+      "monthly_writes": null,
+      "daily_net_commands": null,
+      "current_storage_bytes": null,
+      "monthly_billing_usd": null
+    },
+    "cloudflare": {
+      "ok": false,
+      "requests": 0,
+      "subrequests": 0,
+      "errors": 0,
+      "cpu_p50_us": 0,
+      "cpu_p90_us": 0,
+      "cpu_p99_us": 0
+    }
+  }
+}
